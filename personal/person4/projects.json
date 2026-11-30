@@ -1,0 +1,27 @@
+[
+    {
+        "title": "Fikapausen",
+        "client": "Kvarterskaféet Gläntan",
+        "description": "En kafésida där menyn, öppettiderna och vägbeskrivningen är lätta att hitta även på mobilen."
+    },
+    {
+        "title": "Stigfinnaren",
+        "client": "Friluftsföreningen Bergspåret",
+        "description": "En guide till lokala vandringsleder med tydliga uppgifter om längd, svårighetsgrad och startplats."
+    },
+    {
+        "title": "Formverkstan",
+        "client": "Lera & Form",
+        "description": "En digital katalog för handgjord keramik med produktbilder och information om hur besökaren beställer."
+    },
+    {
+        "title": "Öppet hus",
+        "client": "Kulturhuset Hörnet",
+        "description": "En evenemangssida med program och praktisk information inför en helg med musik och workshops."
+    },
+    {
+        "title": "Ängsverkstan",
+        "client": "Ängens Cykelservice",
+        "description": "En servicesida som hjälper cyklister att jämföra reparationer och förbereda sin bokning."
+    }
+]
