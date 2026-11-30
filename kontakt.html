@@ -15,12 +15,12 @@
     <header class="site-header">
         <div class="container header-inner">
             <a href="index.html" class="logo">Pixelbyrån</a>
-            <button class="navicon" aria-label="Öppna meny" aria-expanded="false">&#9776;</button>
+            <button type="button" class="navicon" aria-label="Öppna meny" aria-expanded="false" aria-controls="site-navigation">&#9776;</button>
             <nav>
-                <ul class="nav">
+                <ul class="nav" id="site-navigation">
                     <li><a href="index.html">Hem</a></li>
                     <li><a href="anstallda.html">Anställda</a></li>
-                    <li><a href="kontakt.html">Kontakt</a></li>
+                    <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
                 </ul>
             </nav>
         </div>
