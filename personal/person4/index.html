@@ -1,1 +1,126 @@
-test
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hannes Pleinadius:s utvecklarportfolio för Pixelbyrån AB med fiktiva webbprojekt och exempel på frontendutveckling.">
+    <title>Pixelbyrån AB – Hannes Pleinadius</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Poppins:wght@600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/navigation.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="../../js/navigation.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.21.0/dist/axios.min.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="../../index.html" class="logo">Pixelbyrån</a>
+            <button class="navicon" type="button" aria-label="Öppna meny" aria-expanded="false" aria-controls="p4-site-nav">&#9776;</button>
+            <nav aria-label="Huvudnavigation">
+                <ul class="nav" id="p4-site-nav">
+                    <li><a href="../../index.html">Hem</a></li>
+                    <li><a href="../../anstallda.html">Anställda</a></li>
+                    <li><a href="../../kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container p4-main">
+        <section class="p4-hero" aria-labelledby="p4-title">
+            <div>
+                <p class="p4-role">Hannes Pleinadius · Pixelbyrån AB</p>
+                <h1 id="p4-title">Frontendutveckling för småföretag</h1>
+                <p>Jag tycker om att bygga webbsidor som gör det lätt att hitta rätt, oavsett om besökaren letar efter dagens meny eller planerar nästa utflykt.</p>
+                <p>Jag börjar med innehållet och testar layouten på en liten skärm. Sedan använder jag HTML, CSS och JavaScript för att göra sidan lätt att använda med både pekskärm och tangentbord.</p>
+                <a class="btn p4-project-link" href="#p4-projects">Se mina exempelprojekt <span aria-hidden="true">↓</span></a>
+            </div>
+            <img class="p4-profile" src="images/Profil_Avatar.png" alt="Illustrerad profilbild av Hannes Pleinadius" width="1254" height="1254">
+        </section>
+
+        <div class="p4-feature">
+            <section class="p4-panel" aria-labelledby="p4-showcase-title">
+                <h2 id="p4-showcase-title">Projekt i bild</h2>
+                <figure class="p4-slide">
+                    <div class="p4-slide-image">
+                        <img id="p4-slide-image" src="images/fikapausen.jpg" alt="Espressokopp och webbsideskoncept i varma terrakottatoner" width="724" height="724">
+                    </div>
+                    <figcaption class="p4-slide-caption" aria-live="polite" aria-atomic="true">
+                        <span id="p4-slide-index">1 av 3</span>
+                        <strong id="p4-slide-title">Fikapausen</strong>
+                    </figcaption>
+                </figure>
+                <div class="p4-slide-controls">
+                    <button class="p4-button" id="p4-previous" type="button" disabled><span aria-hidden="true">←</span> Föregående</button>
+                    <button class="p4-button" id="p4-next" type="button" disabled>Nästa <span aria-hidden="true">→</span></button>
+                </div>
+            </section>
+
+            <section class="p4-panel" aria-labelledby="p4-skills-title">
+                <h2 id="p4-skills-title">Kompetenser</h2>
+                <p class="p4-section-intro">Fiktiva kompetensnivåer.</p>
+                <ul class="p4-skill-list">
+                    <li>
+                        <div class="p4-skill-label">
+                            <span>HTML</span>
+                            <span>85 %</span>
+                        </div>
+                        <div class="p4-skill-track" aria-hidden="true">
+                            <span class="p4-skill-fill p4-skill-html"></span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="p4-skill-label">
+                            <span>CSS</span>
+                            <span>80 %</span>
+                        </div>
+                        <div class="p4-skill-track" aria-hidden="true">
+                            <span class="p4-skill-fill p4-skill-css"></span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="p4-skill-label">
+                            <span>JavaScript</span>
+                            <span>65 %</span>
+                        </div>
+                        <div class="p4-skill-track" aria-hidden="true">
+                            <span class="p4-skill-fill p4-skill-js"></span>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+        <section class="p4-projects" id="p4-projects" aria-labelledby="p4-projects-title">
+            <h2 id="p4-projects-title">Exempelprojekt</h2>
+            <p class="p4-section-intro">Fiktiva uppdrag för småföretag och föreningar.</p>
+            <div class="p4-project-controls">
+                <label class="p4-field" for="p4-search">
+                    Sök projekt
+                    <input id="p4-search" type="search" placeholder="Titel, kund eller beskrivning" disabled>
+                </label>
+                <label class="p4-field" for="p4-sort">
+                    Sortera efter titel
+                    <select id="p4-sort" disabled>
+                        <option value="ascending">A–Ö</option>
+                        <option value="descending">Ö–A</option>
+                    </select>
+                </label>
+            </div>
+            <p id="p4-project-status" class="p4-status" role="status"></p>
+            <noscript><p>Aktivera JavaScript för att visa projekten och använda bildspelet.</p></noscript>
+            <div id="p4-project-list" class="p4-project-list"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Pixelbyrån AB</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,293 @@
+.p4-main {
+    padding-top: var(--space-l);
+    padding-bottom: var(--space-l);
+}
+
+.p4-hero {
+    display: grid;
+    gap: var(--space-l);
+    align-items: center;
+    padding: clamp(1.25rem, 5vw, 3.5rem);
+    border-radius: var(--radius);
+    background: var(--color-dark);
+    color: var(--color-white);
+}
+
+.p4-role {
+    margin-bottom: var(--space-s);
+    color: var(--color-accent);
+    font-weight: 600;
+}
+
+.p4-hero h1 {
+    max-width: 16ch;
+    overflow-wrap: anywhere;
+}
+
+.p4-hero p {
+    max-width: 55ch;
+}
+
+.p4-project-link {
+    margin-top: var(--space-s);
+    color: var(--color-dark);
+}
+
+.p4-project-link:hover {
+    background: var(--color-white);
+}
+
+.p4-profile {
+    width: 100%;
+    max-width: 12rem;
+    margin-inline: auto;
+    border-radius: 50%;
+}
+
+.p4-feature {
+    display: grid;
+    gap: var(--space-m);
+    margin-bottom: var(--space-l);
+}
+
+.p4-panel,
+.p4-project {
+    margin: 0;
+    padding: clamp(1rem, 3vw, 1.75rem);
+    border-radius: var(--radius);
+    background: var(--color-white);
+}
+
+.p4-slide {
+    margin: 0;
+}
+
+.p4-slide-image {
+    overflow: hidden;
+    border-radius: var(--radius);
+    background: var(--color-bg);
+}
+
+.p4-slide-image img {
+    width: 100%;
+    height: clamp(12rem, 52vw, 19rem);
+    object-fit: cover;
+    object-position: center;
+}
+
+.p4-slide-enter {
+    animation: p4-reveal-slide 300ms ease-out;
+}
+
+@keyframes p4-reveal-slide {
+    from {
+        opacity: 0.35;
+        transform: scale(1.04);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.p4-slide-caption {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-s) var(--space-m);
+    align-items: baseline;
+    padding: var(--space-s) 0 var(--space-m);
+}
+
+.p4-slide-caption span,
+.p4-section-intro,
+.p4-status,
+.p4-project-client {
+    color: var(--color-muted);
+}
+
+.p4-slide-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-s);
+    justify-content: space-between;
+}
+
+.p4-button {
+    min-height: 44px;
+    padding: var(--space-s) var(--space-m);
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius);
+    background: var(--color-white);
+    color: var(--color-dark);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.p4-button:hover:enabled {
+    background: var(--color-bg);
+}
+
+.p4-button:disabled {
+    cursor: default;
+    opacity: 0.6;
+}
+
+.p4-main :focus-visible {
+    outline: 2px solid var(--color-dark);
+    outline-offset: 3px;
+}
+
+.p4-hero a:focus-visible {
+    outline-color: var(--color-accent);
+}
+
+.p4-skill-list {
+    display: grid;
+    gap: var(--space-l);
+    margin: var(--space-l) 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.p4-skill-label {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--space-s);
+    margin-bottom: var(--space-s);
+    font-weight: 600;
+}
+
+.p4-skill-label span:last-child {
+    color: var(--color-muted);
+}
+
+.p4-skill-track,
+.p4-skill-fill {
+    height: var(--space-s);
+    border-radius: var(--radius);
+}
+
+.p4-skill-track {
+    background: var(--color-bg);
+}
+
+.p4-skill-fill {
+    display: block;
+    background: var(--color-accent);
+    transform-origin: left;
+    animation: p4-fill-skill 900ms ease-out 150ms both;
+}
+
+.p4-skill-html {
+    width: 85%;
+}
+
+.p4-skill-css {
+    width: 80%;
+}
+
+.p4-skill-js {
+    width: 65%;
+}
+
+@keyframes p4-fill-skill {
+    from {
+        transform: scaleX(0);
+    }
+
+    to {
+        transform: scaleX(1);
+    }
+}
+
+.p4-projects {
+    margin-bottom: 0;
+}
+
+.p4-projects h2,
+.p4-project h3 {
+    margin-bottom: var(--space-s);
+}
+
+.p4-project-controls {
+    display: grid;
+    gap: var(--space-m);
+    margin-bottom: var(--space-m);
+}
+
+.p4-field {
+    display: grid;
+    gap: var(--space-s);
+    min-width: 0;
+    font-weight: 600;
+}
+
+.p4-field input,
+.p4-field select {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: var(--space-s) var(--space-m);
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius);
+    background: var(--color-white);
+    color: var(--color-dark);
+    font: inherit;
+    font-weight: 400;
+}
+
+.p4-field input::placeholder {
+    color: var(--color-muted);
+    opacity: 1;
+}
+
+.p4-project-list {
+    display: grid;
+    gap: var(--space-m);
+}
+
+.p4-project {
+    border-top: 3px solid var(--color-accent);
+}
+
+.p4-project-client {
+    margin-bottom: var(--space-s);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.p4-project p:last-child {
+    margin-bottom: 0;
+}
+
+@media (min-width: 768px) {
+    .p4-hero {
+        grid-template-columns: 3fr 2fr;
+    }
+
+    .p4-profile {
+        max-width: 19rem;
+    }
+
+    .p4-feature {
+        grid-template-columns: 3fr 2fr;
+    }
+
+    .p4-project-controls {
+        grid-template-columns: minmax(0, 26rem) minmax(11rem, auto);
+        justify-content: start;
+    }
+
+    .p4-project-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .p4-slide-enter,
+    .p4-skill-fill {
+        animation: none;
+    }
+}
