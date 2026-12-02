@@ -1,15 +1,33 @@
-/* Samuels personliga sida. Gemensamma färger och typsnitt kommer från ../../css/style.css */
-
 /* ===== Presentation ===== */
+html {
+    scroll-behavior: smooth;
+}
+
 .p1-intro {
     display: grid;
     gap: var(--space-l);
+    align-items: center;
     margin-bottom: var(--space-l);
+    padding: var(--space-l) var(--space-m);
+    border-radius: var(--radius);
+    background-color: var(--color-dark);
+    color: var(--color-white);
+}
+
+.p1-intro h1 {
+    font-size: 2.25rem;
 }
 
 .p1-profile {
     width: 200px;
-    border-radius: 50%;
+    justify-self: center;
+    order: -1;
+}
+
+.p1-role {
+    color: var(--color-accent);
+    font-weight: 600;
+    margin-bottom: var(--space-s);
 }
 
 .p1-role {
@@ -154,11 +172,19 @@
 
 /* ===== Surfplatta och dator ===== */
 @media (min-width: 768px) {
-    .p1-intro {
-        grid-template-columns: 200px 1fr;
-        align-items: center;
+   .p1-intro {
+        grid-template-columns: 3fr 2fr;
+        padding: 4rem;
     }
 
+    .p1-intro h1 {
+        font-size: 3.25rem;
+    }
+
+    .p1-profile {
+        width: 300px;
+        order: 0;
+    }
     .p1-section {
         padding: var(--space-l);
     }
