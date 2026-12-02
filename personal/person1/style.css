@@ -1,0 +1,181 @@
+/* Samuels personliga sida. Gemensamma färger och typsnitt kommer från ../../css/style.css */
+
+/* ===== Presentation ===== */
+.p1-intro {
+    display: grid;
+    gap: var(--space-l);
+    margin-bottom: var(--space-l);
+}
+
+.p1-profile {
+    width: 200px;
+    border-radius: 50%;
+}
+
+.p1-role {
+    color: var(--color-accent);
+    font-weight: 600;
+    margin-bottom: var(--space-s);
+}
+
+/* ===== Sektioner ===== */
+.p1-section {
+    background-color: var(--color-white);
+    border-radius: var(--radius);
+    padding: var(--space-m);
+}
+
+/* VG: dolda tills JavaScript lägger till .p1-visible vid scroll */
+.p1-reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.p1-reveal.p1-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===== Skillbars (VG) ===== */
+.p1-skills {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.p1-skills li {
+    margin-bottom: var(--space-m);
+}
+
+.p1-skill-name {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4px;
+}
+
+.p1-skill-track {
+    display: block;
+    height: 12px;
+    background-color: var(--color-bg);
+    border-radius: var(--radius);
+}
+
+.p1-skill-bar {
+    display: block;
+    height: 100%;
+    background-color: var(--color-accent);
+    border-radius: var(--radius);
+    animation: p1-fill 1.5s ease-out;
+}
+
+/* Bredden på varje stapel */
+.p1-skill-node {
+    width: 90%;
+}
+
+.p1-skill-sql {
+    width: 80%;
+}
+
+.p1-skill-js {
+    width: 75%;
+}
+
+.p1-skill-html {
+    width: 60%;
+}
+
+/* Staplarna växer från 0 till sin bredd när sidan laddas */
+@keyframes p1-fill {
+    from {
+        width: 0;
+    }
+}
+
+/* ===== Bildspel ===== */
+.p1-slideshow {
+    margin: 0 0 var(--space-m);
+}
+
+.p1-slideshow img {
+    width: 100%;
+    border-radius: var(--radius);
+}
+
+.p1-slideshow figcaption {
+    margin-top: var(--space-s);
+    color: var(--color-muted);
+    text-align: center;
+}
+
+.p1-slide-buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.p1-slide-buttons .btn {
+    border: 0;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ===== Projekt ===== */
+.p1-controls {
+    display: grid;
+    gap: var(--space-s);
+    margin-bottom: var(--space-m);
+}
+
+.p1-controls input,
+.p1-controls select {
+    padding: var(--space-s);
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius);
+    font: inherit;
+}
+
+.p1-projects {
+    display: grid;
+    gap: var(--space-m);
+}
+
+.p1-project {
+    padding: var(--space-m);
+    border-left: 4px solid var(--color-accent);
+    background-color: var(--color-bg);
+}
+
+.p1-client {
+    color: var(--color-muted);
+    font-size: 0.9rem;
+}
+
+/* ===== Surfplatta och dator ===== */
+@media (min-width: 768px) {
+    .p1-intro {
+        grid-template-columns: 200px 1fr;
+        align-items: center;
+    }
+
+    .p1-section {
+        padding: var(--space-l);
+    }
+
+    .p1-projects {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .p1-slideshow img {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+}
+
+/* ===== Bred skärm ===== */
+@media (min-width: 1100px) {
+    .p1-projects {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
