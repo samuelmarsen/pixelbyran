@@ -1,0 +1,27 @@
+[
+    {
+        "title": "Bokningssystem",
+        "client": "Frisörsalongen Sax",
+        "description": "Ett system där kunderna själva bokar tid online och får en bekräftelse via e-post."
+    },
+    {
+        "title": "Medlemsregister",
+        "client": "Idrottsföreningen Kvarnen",
+        "description": "En databas över föreningens medlemmar med inloggning för styrelsen."
+    },
+    {
+        "title": "Webbshop",
+        "client": "Lantbutiken Ängen",
+        "description": "Backend för en liten webbshop med varukorg, lagersaldo och orderhantering."
+    },
+    {
+        "title": "Väder-API",
+        "client": "Turistbyrån Fjällen",
+        "description": "Ett API som hämtar väderdata och visar den på turistbyråns hemsida."
+    },
+    {
+        "title": "Inloggning och konton",
+        "client": "Pixelbyrån AB",
+        "description": "Ett gemensamt inloggningssystem som byrån återanvänder i flera kundprojekt."
+    }
+]

@@ -77,7 +77,7 @@ img {
     padding: 0 var(--space-m);
 }
 
-main {
+main.container {
     padding-top: var(--space-l);
     padding-bottom: var(--space-l);
 }

@@ -1,1 +1,104 @@
-test
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixelbyrån AB – Samuel Mårsén</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Poppins:wght@600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/navigation.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="../../index.html" class="logo">Pixelbyrån</a>
+            <button type="button" class="navicon" aria-label="Öppna meny" aria-expanded="false" aria-controls="site-navigation">&#9776;</button>
+            <nav>
+                <ul class="nav" id="site-navigation">
+                    <li><a href="../../index.html">Hem</a></li>
+                    <li><a href="../../anstallda.html">Anställda</a></li>
+                    <li><a href="../../kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Presentation -->
+       <section class="p1-intro">
+            <div>
+                <p class="p1-role">Samuel Mårsén · Backendutvecklare</p>
+                <h1>Teknik som bara fungerar</h1>
+                <p>Jag bygger det som händer bakom kulisserna på våra webbplatser: databaser, inloggningar, bokningssystem och API:er.</p>
+                <p>Mitt mål är att våra kunder aldrig ska behöva tänka på tekniken, utan kunna fokusera på sin verksamhet.</p>
+                <a href="#p1-projekt" class="btn">Se mina projekt &darr;</a>
+            </div>
+            <img class="p1-profile" src="images/profil.svg" alt="Illustrerad profilbild av Samuel Mårsén">
+        </section>
+
+        <!-- Kompetenser (VG: animerade skillbars) -->
+        <section class="p1-section p1-reveal">
+            <h2>Kompetenser</h2>
+            <ul class="p1-skills">
+                <li>
+                    <span class="p1-skill-name">Node.js <span>90 %</span></span>
+                    <span class="p1-skill-track"><span class="p1-skill-bar p1-skill-node"></span></span>
+                </li>
+                <li>
+                    <span class="p1-skill-name">Databaser (SQL) <span>80 %</span></span>
+                    <span class="p1-skill-track"><span class="p1-skill-bar p1-skill-sql"></span></span>
+                </li>
+                <li>
+                    <span class="p1-skill-name">JavaScript <span>75 %</span></span>
+                    <span class="p1-skill-track"><span class="p1-skill-bar p1-skill-js"></span></span>
+                </li>
+                <li>
+                    <span class="p1-skill-name">HTML och CSS <span>60 %</span></span>
+                    <span class="p1-skill-track"><span class="p1-skill-bar p1-skill-html"></span></span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Bildspel -->
+        <section class="p1-section p1-reveal">
+            <h2>Projekt i bilder</h2>
+            <figure class="p1-slideshow">
+                <img id="p1-slide-image" src="images/slide1.svg" alt="Bokningssystem för Frisörsalongen Sax">
+                <figcaption id="p1-slide-caption">Bild 1 av 3</figcaption>
+            </figure>
+            <div class="p1-slide-buttons">
+                <button type="button" class="btn" id="p1-prev">&larr; Föregående</button>
+                <button type="button" class="btn" id="p1-next">Nästa &rarr;</button>
+            </div>
+        </section>
+
+        <!-- Projekt (läses in från projects.json med Axios) -->
+        <section class="p1-section p1-reveal">
+            <h2>Mina projekt</h2>
+            <div class="p1-controls">
+                <label for="p1-filter">Sök projekt</label>
+                <input type="text" id="p1-filter" placeholder="Skriv t.ex. boka">
+                <label for="p1-sort">Sortera</label>
+                <select id="p1-sort">
+                    <option value="az">A–Ö</option>
+                    <option value="za">Ö–A</option>
+                </select>
+            </div>
+            <div id="p1-projects" class="p1-projects" id="p1-projekt"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Pixelbyrån AB</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios@1/dist/axios.min.js"></script>
+    <script src="../../js/navigation.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
