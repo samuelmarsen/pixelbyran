@@ -34,32 +34,55 @@
         
     <main class="container">
         <section class="p3-profile" aria-labelledby="p3-name">
-            <img class="p3-portrait" src="images/bild1.jfif" alt="Porträtt av Edvin">
+            <img class="p3-portrait" src="images/profilbild.jfif" alt="Porträtt av Edvin">
             <div>
-                <h1 id="p3-name">Edvin</h1>
-                <p class="p3-role">Front-end-utvecklare på Pixelbyrån AB</p>
+                <h1 id="p3-name">Edvin Backgård</h1>
+                <p class="p3-role">UX/UI-designer på Pixelbyrån AB</p>
                 <p>
-                    Jag bygger webbplatser åt småföretag. Målet är att besökarna snabbt ska hitta det de söker, oavsett om de vill boka en tid, ställa en fråga eller läsa mer om företagets tjänster.
+                    Jag designar webbplatser för småföretag och börjar med att ta reda på
+                    vad besökarna behöver kunna göra. Sedan skissar jag flöden och tar fram
+                    klickbara prototyper för att prova hur enkelt det är att till exempel
+                    boka en tid eller hitta information på mobilen.
                 </p>
             </div>
         </section>
-        <section aria-labelledby=""p3-gallery-heading">
-            <h2 id="p3-gallery-heading">Bildspel</h2>
+        <section aria-labelledby="p3-gallery-heading">
+            <h2 id="p3-gallery-heading">Tidigare projekt</h2>
 
             <div class="p3-slideshow">
-                <img class="p3-slide" src="images/bild2.jfif" alt="En fågel">
-                <img class="p3-slide" src="images/bild3.jfif" alt="En annan fågel" hidden>
+                <img class="p3-slide" src="images/Bild1.bildspel.jfif" alt="Beställningssida med buketter"
+                width="1672" height="941">
 
-                <div class=""p3-slideshow-controls">
-                    <button type="button" class="btn" id="p3-previous">Föregående</button>
-                    <span id="p3-slide-number" aria-live="polite">Bild 1 av 2</span>
-                    <button type="button" class="btn" id="p3-next">Nästa</button>
+                <img class="p3-slide" src="images/Bild2-bildspel.jfif" alt="Rulla Cykelverkstad bokningssida" 
+                width="1672" height="941" hidden>
+
+                <img class="p3-slide" src="images/Bild3-bildspel.jfif" alt="Kvarterskaffes digitala meny" 
+                width="1672" height="941" hidden>
+
+                <div class="p3-slideshow-controls">
+                    <button type="button" class="btn" id="p3-previous">← Föregående</button>
+                    <span id="p3-slide-number" aria-live="polite">Bild 1 av 3</span>
+                    <button type="button" class="btn" id="p3-next">Nästa →</button>
 
                 </div>
             </div>
         </section>
         <section aria-labelledby="p3-projects-heading">
             <h2 id="p3-projects-heading">Mina projekt</h2>
+            <div class="p3-project-controls">
+                <div>
+                    <label for="p3-search">Sök projekt:</label>
+                    <input id="p3-search" type="search" placeholder="Sök på titel, kund eller beskrivning" disabled>
+                </div>
+
+                <div>
+                    <label for="p3-sort">Sortera efter titel</label>
+                    <select id="p3-sort" disabled>
+                        <option value="asc">A-Ö</option>
+                        <option value="desc">Ö-A</option>
+                    </select>
+                </div>
+            </div>
             <p id="p3-project-status" role="status">Laddar projekt...</p>
             <ul id="p3-projects"></ul>
         </section>

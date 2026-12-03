@@ -1,27 +1,27 @@
 [
     {
-        "title": "Beställningssida för buketter",
+        "title": "Beställningsflöde för buketter",
         "client": "Björk & Blom",
-        "description": "En mobilanpassad sida där kunder kan välja bukettstorlek och skicka en förfrågan inför ett evenemang."
+        "description": "Jag tog fram en mobilprototyp där kunden väljer bukettstorlek och leveransdatum och kan granska sin förfrågan innan den skickas."
     },
     {
         "title": "Digital kafémeny",
         "client": "Kvarterskaffe",
-        "description": "En meny med kategorier för mat och dryck samt information om allergener."
+        "description": "Jag grupperade menyn efter mat och dryck och placerade allergeninformationen intill varje rätt så att den går snabbt att hitta på mobilen."
     },
     {
-        "title": "Servicebokning för cyklar",
+        "title": "Bokningsflöde för cykelservice",
         "client": "Rulla Cykelverkstad",
-        "description": "En bokningssida där kunder kan välja typ av service och beskriva vad som behöver lagas."
+        "description": "Jag skissade ett bokningsflöde där cyklisten kan välja service, beskriva problemet och se en sammanfattning före bokningen."
     },
     {
         "title": "Boendeguide för besökare",
         "client": "Sjövik Gästhem",
-        "description": "En webbplats med rumsinformation, vägbeskrivning och tips på promenader i närheten."
+        "description": "Jag tog fram sidstrukturen och skissade en guide där gäster lätt kan hitta rumsinformation, vägbeskrivningar och promenadförslag."
     },
     {
         "title": "Kursöversikt för keramiker",
         "client": "Lerateljén",
-        "description": "En översikt där besökare kan jämföra kurser utifrån datum, pris och förkunskapsnivå."
+        "description": "Jag designade kurskort med datum, pris och förkunskapsnivå på samma plats i varje kort för att göra kurserna lättare att jämföra."
     }
 ]
