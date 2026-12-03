@@ -1,0 +1,27 @@
+[
+    {
+        "title": "Beställningssida för buketter",
+        "client": "Björk & Blom",
+        "description": "En mobilanpassad sida där kunder kan välja bukettstorlek och skicka en förfrågan inför ett evenemang."
+    },
+    {
+        "title": "Digital kafémeny",
+        "client": "Kvarterskaffe",
+        "description": "En meny med kategorier för mat och dryck samt information om allergener."
+    },
+    {
+        "title": "Servicebokning för cyklar",
+        "client": "Rulla Cykelverkstad",
+        "description": "En bokningssida där kunder kan välja typ av service och beskriva vad som behöver lagas."
+    },
+    {
+        "title": "Boendeguide för besökare",
+        "client": "Sjövik Gästhem",
+        "description": "En webbplats med rumsinformation, vägbeskrivning och tips på promenader i närheten."
+    },
+    {
+        "title": "Kursöversikt för keramiker",
+        "client": "Lerateljén",
+        "description": "En översikt där besökare kan jämföra kurser utifrån datum, pris och förkunskapsnivå."
+    }
+]

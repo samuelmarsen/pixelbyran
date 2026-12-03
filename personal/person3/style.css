@@ -1,0 +1,53 @@
+.p3-profile {
+    display: grid;
+    gap: 2rem;
+    align-items: start;
+}
+
+.p3-portrait {
+    display: block;
+    width: 100%;
+    max-width: 16rem;
+    height: auto;
+    border-radius: 8px;
+}
+
+.p3-role {
+    font-weight: 600;
+}
+
+@media (min-width: 768px) {
+    .p3-profile {
+        grid-template-columns: 16rem minmax(0, 1fr);
+    }
+}
+
+.p3-slideshow {
+    max-width: 24rem;
+}
+
+.p3-slide {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.p3-slide[hidden] {
+    display: none;
+}
+
+.p3-slideshow-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+}
+
+.p3-slideshow-controls button {
+    border:0;
+    color: var(--color-dark);
+    font: inherit;
+    cursor: pointer;
+}
