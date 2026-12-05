@@ -204,3 +204,19 @@ main.container {
         grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
     }
 }
+
+.p2-slide-enter {
+    animation: p2-slide-in 0.4s ease-out;
+}
+
+@keyframes p2-slide-in {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

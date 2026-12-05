@@ -31,6 +31,10 @@ function visaBild() {
     bildElement.src = bilder[aktuellBild];
     bildElement.alt = "Webbplatskoncept, bild " + (aktuellBild + 1);
     bildText.textContent = "Bild " + (aktuellBild + 1) + " av " + bilder.length;
+
+    bildElement.classList.remove("p2-slide-enter");
+    void bildElement.offsetWidth;
+    bildElement.classList.add("p2-slide-enter");
 }
 
 nastaKnapp.addEventListener("click", function () {
@@ -69,6 +73,13 @@ const filtreradeProjekt = allaProjekt.filter(function (projekt) {
     return text.toLowerCase().includes(sokText);
 });
 
+filtreradeProjekt.sort(function (a, b) {
+    if (sortering.value === "desc") {
+        return b.titel.localeCompare(a.titel, "sv");
+    }
+
+    return a.titel.localeCompare(b.titel, "sv");
+});
 filtreradeProjekt.forEach(function (projekt) {
         const kort = document.createElement("article");
         kort.className = "p2-project";
@@ -86,3 +97,6 @@ filtreradeProjekt.forEach(function (projekt) {
         projektLista.append(kort);
     });
 }
+
+sokFalt.addEventListener("input", visaProjekt);
+sortering.addEventListener("change", visaProjekt);
