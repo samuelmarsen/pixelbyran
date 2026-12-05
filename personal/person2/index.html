@@ -6,34 +6,116 @@
     <title>Felix Sandén – Pixelbyrån</title>
     <link rel="stylesheet" href="../../css/style.css">
     <link rel="stylesheet" href="../../css/navigation.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header class="site-header">
         <div class="container header-inner">
             <a href="../../index.html" class="logo">Pixelbyrån</a>
+            <button type="button"
+            class="navicon"
+            aria-label="Öppna meny"
+            aria-expanded="false"
+            aria-controls="site-navigation">&#9776;</button>
             <nav aria-label="Huvudnavigation">
-                <a href="../../index.html">Hem</a>
-                <a href="../../anstallda.html">Anställda</a>
-                <a href="../../kontakt.html">Kontakt</a>
+                <ul class="nav" id="site-navigation">
+                <li><a href="../../index.html">Hem</a></li>
+                <li><a href="../../anstallda.html">Anställda</a></li>
+                <li><a href="../../kontakt.html">Kontakt</a></li>
+                </ul>
             </nav>
         </div>
     </header>
 
     <main class="container">
+        <section class="p2-intro">
         <h1>Felix Sandén</h1>
         <img src="../../images/profil-exempel.svg"
              alt="Profilsiluett för Felix Sandén"
              width="250" height="250">
+             <div class="p2-intro-text">
 
         <h2>Frontendutvecklare</h2>
         <p>
-            Jag utvecklar tydliga och användarvänliga gränssnitt
-            med HTML, CSS och JavaScript.
+            Jag utvecklar tydliga och användarvänliga webbplatser med
+    HTML, CSS och JavaScript. Jag tycker om att förvandla
+    idéer och skisser till fungerande gränssnitt.
         </p>
         <p>
-            Mitt fokus är att våra webbplatser ska fungera
-            lika bra på mobil som på dator.
+            På Pixelbyrån samarbetar jag med designers och
+    backendutvecklare för att skapa webbplatser åt småföretag.
+    Jag fokuserar på tydlig navigation, tillgänglighet och
+    att webbplatsen fungerar lika bra på mobil som på dator.
         </p>
+    </div>
+        </section>
+        <section class="p2-skills" aria-labelledby="p2-skills-heading">
+    <h2 id="p2-skills-heading">Kompetenser</h2>
+    <p>Fiktiva kompetensnivåer.</p>
+
+    <ul class="p2-skill-list">
+        <li>
+            <p>HTML – 85 %</p>
+            <div class="p2-skill-track" aria-hidden="true">
+                <span class="p2-skill-fill p2-skill-html"></span>
+            </div>
+        </li>
+        <li>
+            <p>CSS – 80 %</p>
+            <div class="p2-skill-track" aria-hidden="true">
+                <span class="p2-skill-fill p2-skill-css"></span>
+            </div>
+        </li>
+        <li>
+            <p>JavaScript – 65 %</p>
+            <div class="p2-skill-track" aria-hidden="true">
+                <span class="p2-skill-fill p2-skill-js"></span>
+            </div>
+        </li>
+    </ul>
+</section>
+    <section class="p2-gallery" aria-labelledby="p2-gallery-heading">
+    <h2 id="p2-gallery-heading">Projekt i bilder</h2>
+
+    <figure>
+        <img id="p2-slide-image"
+             src="images/bild1.png"
+             alt="Hemsidan Stilrent.">
+        <figcaption id="p2-slide-caption" aria-live="polite">
+            Bild 1 av 5: Hemsidan Stilrent.
+        </figcaption>
+    </figure>
+
+    <div class="p2-slide-controls">
+        <button type="button" id="p2-prev" disabled>
+            ← Föregående
+        </button>
+        <button type="button" id="p2-next" disabled>
+            Nästa →
+        </button>
+    </div>
+</section>
+        <section class="p2-projects" aria-labelledby="p2-projects-heading">
+    <h2 id="p2-projects-heading">Mina projekt</h2>
+    <div class="p2-project-controls">
+    <div>
+        <label for="p2-search">Sök projekt</label>
+        <input type="search"
+               id="p2-search"
+               placeholder="Titel, kund eller beskrivning">
+    </div>
+
+    <div>
+        <label for="p2-sort">Sortera efter titel</label>
+        <select id="p2-sort">
+            <option value="asc">A–Ö</option>
+            <option value="desc">Ö–A</option>
+        </select>
+    </div>
+</div>
+    <p id="p2-project-status" role="status"></p>
+    <div id="p2-project-list"></div>
+    </section>
 
         <a href="../../anstallda.html">Tillbaka till alla anställda</a>
     </main>
@@ -43,5 +125,8 @@
             <p>© 2026 Pixelbyrån AB</p>
         </div>
     </footer>
+    <script src="../../js/navigation.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1/dist/axios.min.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

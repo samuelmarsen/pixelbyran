@@ -1,0 +1,206 @@
+main.container {
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+.p2-intro,
+.p2-gallery,
+.p2-projects {
+    margin-bottom: 40px;
+}
+
+.p2-intro img,
+.p2-gallery img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.p2-gallery img {
+    width: 100%;
+    max-width: 600px;
+}
+
+.p2-slide-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.p2-intro {
+    padding: var(--space-l);
+    border-radius: var(--radius);
+    background-color: var(--color-dark);
+    color: var(--color-white);
+}
+
+.p2-intro h2 {
+    color: var(--color-accent);
+}
+
+.p2-intro img {
+    border-radius: var(--radius);
+    margin-bottom: var(--space-m);
+}
+
+@media (min-width: 768px) {
+    .p2-intro {
+        display: grid;
+        grid-template-columns: 250px minmax(0, 1fr);
+        gap: var(--space-l);
+        align-items: center;
+    }
+
+    .p2-intro h1 {
+        grid-column: 1 / -1;
+    }
+}
+
+.p2-gallery,
+.p2-projects {
+    padding: var(--space-m);
+    border-radius: var(--radius);
+    background-color: var(--color-white);
+}
+
+.p2-gallery figure {
+    margin: 0;
+}
+
+.p2-gallery figcaption {
+    margin-top: var(--space-s);
+    color: var(--color-muted);
+    text-align: center;
+}
+
+/* ===== Projektkort ===== */
+#p2-project-list {
+    display: grid;
+    gap: var(--space-m);
+}
+
+.p2-project {
+    min-width: 0;
+    padding: var(--space-m);
+    border-top: 4px solid var(--color-accent);
+    border-radius: var(--radius);
+    background-color: var(--color-bg);
+}
+
+.p2-project h3 {
+    margin-bottom: var(--space-s);
+}
+
+.p2-project p:last-child {
+    margin-bottom: 0;
+}
+
+@media (min-width: 768px) {
+    #p2-project-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+.p2-slide-controls button {
+    padding: var(--space-s) var(--space-m);
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius);
+    background-color: var(--color-white);
+    color: var(--color-dark);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.p2-slide-controls button:hover {
+    background-color: var(--color-bg);
+}
+
+/* ===== Kompetenser ===== */
+.p2-skills {
+    margin-bottom: 40px;
+    padding: var(--space-m);
+    border-radius: var(--radius);
+    background-color: var(--color-white);
+}
+
+.p2-skill-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.p2-skill-list li {
+    margin-bottom: var(--space-m);
+}
+
+.p2-skill-track {
+    height: 12px;
+    border-radius: var(--radius);
+    background-color: var(--color-bg);
+}
+
+.p2-skill-fill {
+    display: block;
+    height: 100%;
+    border-radius: var(--radius);
+    background-color: var(--color-accent);
+    transform-origin: left;
+    animation: p2-fill 1.5s ease-out;
+}
+
+.p2-skill-html {
+    width: 85%;
+}
+
+.p2-skill-css {
+    width: 80%;
+}
+
+.p2-skill-js {
+    width: 65%;
+}
+
+@keyframes p2-fill {
+    from {
+        transform: scaleX(0);
+    }
+
+    to {
+        transform: scaleX(1);
+    }
+}
+
+.p2-project-controls {
+    display: grid;
+    gap: var(--space-m);
+    margin-bottom: var(--space-m);
+}
+
+.p2-project-controls label {
+    display: block;
+    margin-bottom: var(--space-s);
+    font-weight: 600;
+}
+
+.p2-project-controls input,
+.p2-project-controls select {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 44px;
+    padding: var(--space-s) var(--space-m);
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius);
+    background-color: var(--color-white);
+    color: var(--color-dark);
+    font: inherit;
+}
+
+@media (min-width: 768px) {
+    .p2-project-controls {
+        grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    }
+}

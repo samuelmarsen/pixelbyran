@@ -1,0 +1,27 @@
+[
+    {
+        "titel": "Kvarterskaffet",
+        "kund": "Kvarterskaffet AB",
+        "beskrivning": "En mobilanpassad webbplats med caféets meny, öppettider och kontaktuppgifter."
+    },
+    {
+        "titel": "Träningskompisen",
+        "kund": "Aktiv Träning",
+        "beskrivning": "Ett gränssnitt där besökare kan se träningspass och hitta information om gymmets medlemskap."
+    },
+    {
+        "titel": "Skärgårdsbo",
+        "kund": "Skärgårdsbo Stuguthyrning",
+        "beskrivning": "En webbplats som presenterar semesterstugor med bilder, utrustning och priser."
+    },
+    {
+        "titel": "Stilrent",
+        "kund": "Stilrent Kläder",
+        "beskrivning": "En produktkatalog med tydliga kategorier och en layout som fungerar på både mobil och dator."
+    },
+    {
+        "titel": "Örebro Tennisklubb",
+        "kund": "Örebro Tennisklubb",
+        "beskrivning": "En fiktiv föreningswebbplats med information om träning, tävlingar och medlemskap."
+    }
+]
