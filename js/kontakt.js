@@ -3,20 +3,20 @@ const contactStatus = contactForm.querySelector(".contact-status");
 
 const contactFields = [
     {
-        input: contactForm.nextElementSibling.namedItem("name"),
+        input: contactForm.elements.namedItem("name"),
         isValid: (value) => 
             /^(?:\p{L}\p{M}*)+(?:[ '\u2019-](?:\p{L}\p{M}*)+)*$/u.test(value)
             && (value.match(/\p{L}/gu) || []).length >= 2,
         error: "Skriv ett namn med minst två bokstäver."
     },
     {
-        input: contactForm.nextElementSibling.namedItem("phone"),
-        isvalid: (value) => /^\+?\d(?:[\d -]*\d)?$/.test(value),
+        input: contactForm.elements.namedItem("phone"),
+        isValid: (value) => /^\+?\d(?:[\d -]*\d)?$/.test(value),
         error: "Använd siffror, eventuellt ett + först, samt mellanslag eller bindestreck mellan siffrorna."
 
     },
     {
-        input: contactForm.nextElementSibling.namedItem("email"),
+        input: contactForm.elements.namedItem("email"),
         isValid: (value) => /^[^\s@]+@[^\s@]+\.[^\s@.]+$/.test(value),
         error: "Ange en e-postadress, till exempel namn@exempel.se."
     },
@@ -30,7 +30,7 @@ const contactFields = [
 function validateContactField(field) {
     const { input, isValid, error } = field;
     const valid = isValid(input.value.trim());
-    const feedback = document.getElementById(input.getAttribute("aria.describedy"));
+    const feedback = document.getElementById(input.getAttribute("aria-describedby"));
     const message = valid ? "Ser bra ut." : error;
 
     input.classList.toggle("valid", valid);

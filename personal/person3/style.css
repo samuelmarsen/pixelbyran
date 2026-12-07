@@ -152,4 +152,64 @@
     .p3-project-controls {
         grid-template-columns: minmax(0, 1fr) 12rem;
     }
+
+.p3-skills {
+    padding: clamp(1rem, 3vw, 2rem);
+    border: 1px solid #dce2e8;
+    border-radius: var(--radius);
+    background-color: var(--color-white);
+}
+
+.p3-skill + .p3-skill {
+    margin-top: 1rem;
+}
+
+.p3-skill p {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.4rem;
+}
+
+.p3-skill-track {
+    overflow: hidden;
+    border-radius: 999px;
+    background-color: var(--color-bg);
+}
+
+.p3-skill-fill {
+    height: 0.65rem;
+    border-radius: inherit;
+    background-color: var(--color-accent);
+    transform-origin: left center;
+    animation: p3-fill-skill 900ms ease-out;
+}
+
+.p3-skill-ui {
+    width: 90%;
+}
+
+.p3-skill-prototype {
+    width: 85%;
+}
+
+.p3-skill-flows {
+    width: 80%;
+}
+
+@keyframes p3-fill-skill {
+    from {
+        transform: scaleX(0);
+    }
+
+    to {
+        transform: scaleX(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .p3-skill-fill {
+        animation: none;
+    }
+}
 }
