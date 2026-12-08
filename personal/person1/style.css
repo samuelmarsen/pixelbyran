@@ -43,7 +43,7 @@ html {
     padding: var(--space-m);
 }
 
-/* VG: dolda tills JavaScript lägger till .p1-visible vid scroll */
+/* dolda tills JavaScript lägger till .p1-visible vid scroll */
 .p1-reveal {
     opacity: 0;
     transform: translateY(40px);
@@ -55,7 +55,7 @@ html {
     transform: translateY(0);
 }
 
-/* ===== Skillbars (VG) ===== */
+/* ===== Skillbars===== */
 .p1-skills {
     list-style: none;
     margin: 0;
