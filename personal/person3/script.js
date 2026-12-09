@@ -66,9 +66,15 @@ const slideNumber = document.querySelector("#p3-slide-number");
 let currentSlide = 0;
 
 function changeSlide(step) {
-    slides[currentSlide].hidden = true;
+    const oldSlide = slides[currentSlide];
+    oldSlide.hidden = true;
+    oldSlide.classList.remove("p3-slide-enter");
+
     currentSlide = (currentSlide + step + slides.length) % slides.length;
-    slides[currentSlide].hidden = false;
+
+    const newSlide = slides[currentSlide];
+    newSlide.hidden = false;
+    newSlide.classList.add("p3-slide-enter");
 
     slideNumber.textContent = `Bild ${currentSlide + 1} av ${slides.length}`;
 }

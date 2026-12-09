@@ -212,4 +212,24 @@
         animation: none;
     }
 }
+
+.p3-slide-enter {
+    animation: p3-slide-fade-in 350ms ease-out;
+}
+
+@keyframes p3-slide-fade-in {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .p3-slide-enter {
+        animation: none;
+    }
+}
 }
