@@ -39,7 +39,7 @@ const projectContainer = document.querySelector("#p1-projects");
 const filterInput = document.querySelector("#p1-filter");
 const sortSelect = document.querySelector("#p1-sort");
 
-let projects = []; // fylls när JSON-filen har lästs in
+let projects = []; 
 
 function showProjects() {
     const searchText = filterInput.value.toLowerCase();
