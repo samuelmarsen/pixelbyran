@@ -96,7 +96,7 @@ sortSelect.addEventListener("change", showProjects);
 
 
 /* =========================================
-   3. VG: sektioner glider in när man scrollar
+    sektioner glider in när man scrollar
    ========================================= */
 const revealSections = document.querySelectorAll(".p1-reveal");
 
