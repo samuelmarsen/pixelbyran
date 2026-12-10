@@ -1,6 +1,3 @@
-/* =========================================
-   1. Bildspel – bläddra med knappar
-   ========================================= */
 const slides = [
     { src: "images/slide1.svg", alt: "Bokningssystem för Frisörsalongen Sax" },
     { src: "images/slide2.svg", alt: "Medlemsregister för Idrottsföreningen Kvarnen" },
@@ -23,7 +20,7 @@ function showSlide() {
 nextButton.addEventListener("click", function () {
     currentSlide++;
     if (currentSlide >= slides.length) {
-        currentSlide = 0; // börja om från första bilden
+        currentSlide = 0; 
     }
     showSlide();
 });
@@ -31,15 +28,13 @@ nextButton.addEventListener("click", function () {
 prevButton.addEventListener("click", function () {
     currentSlide--;
     if (currentSlide < 0) {
-        currentSlide = slides.length - 1; // hoppa till sista bilden
+        currentSlide = slides.length - 1; 
     }
     showSlide();
 });
 
 
-/* =========================================
-   2. Projekt – läses in från JSON med Axios
-   ========================================= */
+
 const projectContainer = document.querySelector("#p1-projects");
 const filterInput = document.querySelector("#p1-filter");
 const sortSelect = document.querySelector("#p1-sort");
@@ -49,12 +44,11 @@ let projects = []; // fylls när JSON-filen har lästs in
 function showProjects() {
     const searchText = filterInput.value.toLowerCase();
 
-    // Filtrera: behåll bara projekt vars titel innehåller söktexten
+    
     const filtered = projects.filter(function (project) {
         return project.title.toLowerCase().includes(searchText);
     });
 
-    // Sortera i bokstavsordning (localeCompare hanterar å, ä och ö)
     filtered.sort(function (a, b) {
         return a.title.localeCompare(b.title, "sv");
     });
@@ -62,7 +56,6 @@ function showProjects() {
         filtered.reverse();
     }
 
-    // Skriv ut projekten
     projectContainer.innerHTML = "";
 
     if (filtered.length === 0) {
@@ -90,20 +83,17 @@ axios.get("projects.json")
         projectContainer.innerHTML = "<p>Projekten kunde inte laddas.</p>";
     });
 
-// Uppdatera listan direkt när användaren skriver eller byter sortering
+
 filterInput.addEventListener("input", showProjects);
 sortSelect.addEventListener("change", showProjects);
 
 
-/* =========================================
-    sektioner glider in när man scrollar
-   ========================================= */
 const revealSections = document.querySelectorAll(".p1-reveal");
 
 function revealOnScroll() {
     for (const section of revealSections) {
         const top = section.getBoundingClientRect().top;
-        // Om sektionens överkant är inom skärmen (med 100px marginal)
+
         if (top < window.innerHeight - 100) {
             section.classList.add("p1-visible");
         }
@@ -111,4 +101,4 @@ function revealOnScroll() {
 }
 
 window.addEventListener("scroll", revealOnScroll);
-revealOnScroll(); // kör en gång direkt för det som redan syns
+revealOnScroll(); 
